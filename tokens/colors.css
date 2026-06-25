@@ -1,0 +1,110 @@
+/* Claude Design System — Color Tokens
+   Two-layer system:
+     Layer 1 — Primitive palette  (raw values, never used in components directly)
+     Layer 2 — Semantic aliases   (what code and designers reference)
+*/
+
+:root {
+
+  /* ─────────────────────────────────────────────────────────────
+     LAYER 1 · PRIMITIVES
+  ───────────────────────────────────────────────────────────── */
+
+  /* Sand — warm neutral backbone */
+  --sand-0:    #FFFFFF;
+  --sand-50:   #FDFCFB;
+  --sand-100:  #F8F7F4;   /* main canvas */
+  --sand-150:  #F3F0EB;
+  --sand-200:  #EDE8DF;   /* user message bubble */
+  --sand-250:  #E5DDD1;
+  --sand-300:  #D9D0C3;
+  --sand-400:  #C4B9A9;
+  --sand-500:  #A89D8E;
+  --sand-600:  #8A8070;
+  --sand-700:  #6B6257;
+  --sand-800:  #4D4640;
+  --sand-850:  #3A342E;
+  --sand-900:  #2A251F;
+  --sand-950:  #1A1611;   /* sidebar */
+  --sand-1000: #0D0B08;
+
+  /* Orange — Claude brand accent */
+  --orange-100: #FBE8DE;
+  --orange-200: #F5C9B0;
+  --orange-300: #EDA97C;
+  --orange-400: #E28F5E;
+  --orange-500: #D97757;  /* PRIMARY — logo, avatar ring, CTAs */
+  --orange-600: #C4643F;
+  --orange-700: #A05030;
+  --orange-800: #7A3D22;
+
+  /* Cream — warm white tints */
+  --cream-100: #FFFDF9;
+  --cream-200: #FFF8F0;
+  --cream-300: #FFF0E0;
+
+  /* State colors */
+  --green-100: #DFF6E8;
+  --green-500: #1F9B55;
+  --green-700: #146B3A;
+
+  --red-100:   #FCE4E4;
+  --red-500:   #D13434;
+  --red-700:   #9B2020;
+
+  --yellow-100: #FEF3C7;
+  --yellow-500: #D97706;
+
+  --blue-100:  #DBEAFE;
+  --blue-500:  #2563EB;
+
+  /* ─────────────────────────────────────────────────────────────
+     LAYER 2 · SEMANTIC ALIASES
+  ───────────────────────────────────────────────────────────── */
+
+  /* — Brand — */
+  --brand:            var(--orange-500);
+  --brand-hover:      var(--orange-600);
+  --brand-active:     var(--orange-700);
+  --brand-subtle:     var(--orange-100);
+  --brand-text:       var(--orange-700);
+
+  /* — Backgrounds — */
+  --bg-000:           var(--sand-0);       /* modals, pure white panels      */
+  --bg-100:           var(--sand-100);     /* main app canvas                */
+  --bg-200:           var(--sand-200);     /* human message bubble           */
+  --bg-300:           var(--sand-250);     /* hover on interactive row       */
+  --bg-400:           var(--sand-300);     /* pressed / active state         */
+  --bg-sidebar:       var(--sand-950);     /* left sidebar                   */
+  --bg-sidebar-hover: var(--sand-900);     /* sidebar item hover             */
+  --bg-input:         var(--sand-0);       /* composer input surface         */
+  --bg-overlay:       rgba(26,22,17,0.48); /* modal backdrop                 */
+
+  /* — Text — */
+  --text-000:         var(--sand-950);     /* primary — on light bg          */
+  --text-100:         var(--sand-900);     /* standard body text             */
+  --text-200:         var(--sand-700);     /* secondary / supporting         */
+  --text-300:         var(--sand-600);     /* muted / placeholder            */
+  --text-400:         var(--sand-400);     /* disabled                       */
+  --text-sidebar:     var(--sand-150);     /* sidebar primary text           */
+  --text-sidebar-muted: var(--sand-500);   /* sidebar secondary text         */
+  --text-on-brand:    var(--sand-0);       /* text on orange button          */
+  --text-brand:       var(--orange-600);   /* inline orange text / links     */
+
+  /* — Borders — */
+  --border-100:       var(--sand-150);     /* hairline / subtle rule         */
+  --border-200:       var(--sand-250);     /* default divider                */
+  --border-300:       var(--sand-300);     /* strong border / input idle     */
+  --border-focus:     var(--orange-400);   /* focus ring                     */
+  --border-sidebar:   rgba(255,255,255,0.08); /* sidebar rule                */
+
+  /* — Status — */
+  --status-success:   var(--green-500);
+  --status-success-bg: var(--green-100);
+  --status-error:     var(--red-500);
+  --status-error-bg:  var(--red-100);
+  --status-warning:   var(--yellow-500);
+  --status-warning-bg: var(--yellow-100);
+  --status-info:      var(--blue-500);
+  --status-info-bg:   var(--blue-100);
+}

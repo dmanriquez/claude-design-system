@@ -1,0 +1,26 @@
+<!-- @dsCard group="Foundations" viewport="700x160" name="Radios de borde" subtitle="9 valores — desde xs=4px hasta full=pill" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 24px; display: flex; gap: 12px; align-items: flex-end; }
+  .item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .box { width: 56px; height: 56px; background: var(--bg-200); border: 1.5px solid var(--border-200); }
+  .name { font-size: 9.5px; font-weight: 600; color: var(--text-200); text-align: center; }
+  .px { font-size: 9px; font-family: var(--font-mono); color: var(--text-300); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="border-radius:var(--radius-none)"></div><div class="name">none</div><div class="px">0px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-xs)"></div><div class="name">xs</div><div class="px">4px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-sm)"></div><div class="name">sm</div><div class="px">6px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-md)"></div><div class="name">md</div><div class="px">8px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-lg)"></div><div class="name">lg</div><div class="px">12px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-xl)"></div><div class="name">xl</div><div class="px">16px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-2xl)"></div><div class="name">2xl</div><div class="px">20px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-3xl)"></div><div class="name">3xl</div><div class="px">28px</div></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-full); width:56px; height:56px"></div><div class="name">full</div><div class="px">pill</div></div>
+</body>
+</html>

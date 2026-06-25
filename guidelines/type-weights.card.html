@@ -1,0 +1,33 @@
+<!-- @dsCard group="Type" viewport="700x180" name="Pesos y espaciado" subtitle="Weight stack · tracking · leading tokens" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 22px 28px; display: flex; gap: 32px; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .row { display: flex; align-items: baseline; gap: 12px; }
+  .label { font-size: 10px; font-family: var(--font-mono); color: var(--text-300); min-width: 120px; }
+  .sample { color: var(--text-100); font-size: 15px; }
+  .divider { width: 1px; background: var(--border-200); align-self: stretch; }
+</style>
+</head>
+<body>
+  <div class="col" style="flex:1">
+    <div class="row"><div class="label">--weight-light 300</div><div class="sample" style="font-weight:300">Texto ligero</div></div>
+    <div class="row"><div class="label">--weight-regular 400</div><div class="sample" style="font-weight:400">Texto normal</div></div>
+    <div class="row"><div class="label">--weight-medium 500</div><div class="sample" style="font-weight:500">Texto medio</div></div>
+    <div class="row"><div class="label">--weight-semibold 600</div><div class="sample" style="font-weight:600">Seminegrita</div></div>
+    <div class="row"><div class="label">--weight-bold 700</div><div class="sample" style="font-weight:700">Negrita</div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="col" style="flex:1">
+    <div class="row"><div class="label">--tracking-tighter</div><div class="sample" style="letter-spacing:-0.04em;font-weight:600">Título display</div></div>
+    <div class="row"><div class="label">--tracking-tight</div><div class="sample" style="letter-spacing:-0.02em;font-weight:500">Subtítulo</div></div>
+    <div class="row"><div class="label">--tracking-normal</div><div class="sample" style="letter-spacing:0">Cuerpo normal</div></div>
+    <div class="row"><div class="label">--tracking-wide</div><div class="sample" style="letter-spacing:0.03em;font-size:13px">Etiqueta</div></div>
+    <div class="row"><div class="label">--tracking-widest</div><div class="sample" style="letter-spacing:0.1em;font-size:11px;font-weight:600;text-transform:uppercase">MICRO LABEL</div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!-- @dsCard group="Type" viewport="700x200" name="Familias tipográficas" subtitle="Sans · Display · Mono — los tres pesos del sistema" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); display: flex; height: 200px; }
+  .col { flex: 1; padding: 22px 24px; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid var(--border-200); }
+  .col:last-child { border-right: none; }
+  .tag { font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; color: var(--text-300); text-transform: uppercase; }
+  .family { font-size: 11px; font-family: var(--font-mono); color: var(--text-300); margin-top: 2px; }
+  .specimen { font-size: 22px; color: var(--text-000); line-height: 1.25; margin-top: 10px; }
+  .weights { display: flex; gap: 10px; margin-top: auto; }
+  .w { font-size: 12px; padding: 2px 8px; border-radius: 4px; background: var(--bg-200); color: var(--text-200); }
+</style>
+</head>
+<body>
+  <div class="col">
+    <div>
+      <div class="tag">Sans · UI</div>
+      <div class="family">--font-sans · DM Sans</div>
+    </div>
+    <div class="specimen">Aa Bb Cc<br><span style="font-size:14px;color:var(--text-200)">El texto de interfaz cotidiano</span></div>
+    <div class="weights">
+      <span class="w" style="font-weight:300">Light</span>
+      <span class="w" style="font-weight:400">Regular</span>
+      <span class="w" style="font-weight:500">Medium</span>
+      <span class="w" style="font-weight:600">Semibold</span>
+      <span class="w" style="font-weight:700">Bold</span>
+    </div>
+  </div>
+  <div class="col">
+    <div>
+      <div class="tag">Display · Editorial</div>
+      <div class="family">--font-display · DM Serif Display</div>
+    </div>
+    <div class="specimen" style="font-family:var(--font-display); font-size:26px">Aa Bb Cc<br><span style="font-size:14px;font-family:var(--font-sans);color:var(--text-200)">Momentos de énfasis editorial</span></div>
+    <div class="weights"><span class="w" style="font-family:var(--font-display)">Regular</span><span class="w" style="font-family:var(--font-display);font-style:italic">Italic</span></div>
+  </div>
+  <div class="col">
+    <div>
+      <div class="tag">Mono · Código</div>
+      <div class="family">--font-mono · JetBrains Mono</div>
+    </div>
+    <div class="specimen" style="font-family:var(--font-mono); font-size:18px">const x = 42;<br><span style="font-size:13px;color:var(--text-200)">Bloques de código · inline</span></div>
+    <div class="weights"><span class="w" style="font-family:var(--font-mono)">Regular</span><span class="w" style="font-family:var(--font-mono);font-weight:500">Medium</span></div>
+  </div>
+</body>
+</html>

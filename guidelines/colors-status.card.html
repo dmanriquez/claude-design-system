@@ -1,0 +1,41 @@
+<!-- @dsCard group="Colors" viewport="700x140" name="Status · Estados semánticos" subtitle="Success, error, warning, info" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 20px 24px; display: flex; gap: 12px; }
+  .chip { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .badge { border-radius: var(--radius-md); padding: 10px 14px; font-size: 12px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .token { font-size: 9.5px; font-family: var(--font-mono); color: var(--text-300); }
+</style>
+</head>
+<body>
+  <div class="chip">
+    <div class="badge" style="background:var(--status-success-bg); color:var(--status-success)">
+      <div class="dot" style="background:var(--status-success)"></div>Completado
+    </div>
+    <div class="token">--status-success / -bg</div>
+  </div>
+  <div class="chip">
+    <div class="badge" style="background:var(--status-error-bg); color:var(--status-error)">
+      <div class="dot" style="background:var(--status-error)"></div>Error
+    </div>
+    <div class="token">--status-error / -bg</div>
+  </div>
+  <div class="chip">
+    <div class="badge" style="background:var(--status-warning-bg); color:var(--status-warning)">
+      <div class="dot" style="background:var(--status-warning)"></div>Advertencia
+    </div>
+    <div class="token">--status-warning / -bg</div>
+  </div>
+  <div class="chip">
+    <div class="badge" style="background:var(--status-info-bg); color:var(--status-info)">
+      <div class="dot" style="background:var(--status-info)"></div>Información
+    </div>
+    <div class="token">--status-info / -bg</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!-- @dsCard group="Colors" viewport="700x240" name="Surfaces · Backgrounds" subtitle="Tokens semánticos de superficie — canvas, sidebar, mensajes" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-sans); display: flex; height: 240px; }
+  .panel { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; gap: 8px; }
+  .panel.light { background: var(--bg-100); }
+  .panel.sidebar { background: var(--bg-sidebar); }
+  .token { font-size: 10.5px; font-weight: 600; color: var(--text-200); }
+  .token.inv { color: var(--text-sidebar-muted); }
+  .value { font-size: 10px; font-family: var(--font-mono); color: var(--text-300); }
+  .value.inv { color: rgba(255,255,255,0.3); }
+  .divider { width: 3px; background: var(--border-200); }
+  .row { display: flex; gap: 6px; padding: 16px; }
+  .bubble-wrap { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .bubble { border-radius: var(--radius-message); padding: 10px 14px; font-size: 12px; }
+  .bubble.user { background: var(--bg-200); color: var(--text-000); align-self: flex-end; }
+  .bubble.model { background: transparent; color: var(--text-100); align-self: flex-start; }
+  .label-row { display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <div class="panel light" style="flex:1.2">
+    <div class="bubble-wrap">
+      <div class="bubble user">¿Cómo funciona la IA?</div>
+      <div class="bubble model">La IA aprende patrones a partir de datos…</div>
+    </div>
+    <div class="token">--bg-100 · canvas</div>
+    <div class="value">#F8F7F4</div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0;width:1px;background:var(--border-200)"></div>
+  <div class="panel" style="background:var(--bg-200); flex:0.5; justify-content:center; gap:4px">
+    <div class="token">--bg-200</div>
+    <div class="value">Burbuja usuario</div>
+    <div class="value">#EDE8DF</div>
+  </div>
+  <div style="width:1px;background:rgba(255,255,255,0.1)"></div>
+  <div class="panel sidebar" style="flex:0.7">
+    <div class="token inv">--bg-sidebar</div>
+    <div class="value inv">#1A1611</div>
+    <div style="margin-top:4px;font-size:10px;color:var(--text-sidebar);opacity:0.8">Sidebar</div>
+  </div>
+</body>
+</html>

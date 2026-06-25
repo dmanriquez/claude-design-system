@@ -1,0 +1,48 @@
+<!-- @dsCard group="Colors" viewport="700x200" name="Text · Jerarquía tipográfica" subtitle="Tokens semánticos de color de texto" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 24px 28px; display: flex; flex-direction: column; gap: 0; }
+  .row { display: flex; align-items: baseline; gap: 16px; padding: 7px 0; border-bottom: 1px solid var(--border-100); }
+  .row:last-child { border-bottom: none; }
+  .sample { font-size: 15px; min-width: 220px; }
+  .meta { font-size: 10px; font-family: var(--font-mono); color: var(--text-300); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="dot" style="background:var(--text-000)"></div>
+    <div class="sample" style="color:var(--text-000); font-weight:600">Texto primario</div>
+    <div class="meta">--text-000 · #1A1611 · sand-950</div>
+  </div>
+  <div class="row">
+    <div class="dot" style="background:var(--text-100)"></div>
+    <div class="sample" style="color:var(--text-100)">Cuerpo estándar de respuesta</div>
+    <div class="meta">--text-100 · #2A251F · sand-900</div>
+  </div>
+  <div class="row">
+    <div class="dot" style="background:var(--text-200)"></div>
+    <div class="sample" style="color:var(--text-200)">Texto secundario / etiquetas</div>
+    <div class="meta">--text-200 · #6B6257 · sand-700</div>
+  </div>
+  <div class="row">
+    <div class="dot" style="background:var(--text-300)"></div>
+    <div class="sample" style="color:var(--text-300)">Placeholder · descripción muted</div>
+    <div class="meta">--text-300 · #8A8070 · sand-600</div>
+  </div>
+  <div class="row">
+    <div class="dot" style="background:var(--text-400)"></div>
+    <div class="sample" style="color:var(--text-400)">Texto deshabilitado</div>
+    <div class="meta">--text-400 · #C4B9A9 · sand-400</div>
+  </div>
+  <div class="row">
+    <div class="dot" style="background:var(--brand); border-radius:2px"></div>
+    <div class="sample" style="color:var(--text-brand)">Enlace en texto / énfasis</div>
+    <div class="meta">--text-brand · #C4643F · orange-600</div>
+  </div>
+</body>
+</html>

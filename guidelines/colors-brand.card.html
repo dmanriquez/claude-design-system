@@ -1,0 +1,60 @@
+<!-- @dsCard group="Colors" viewport="700x200" name="Brand · Orange" subtitle="La identidad cromática de Claude — cobre cálido" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); display: flex; align-items: center; padding: 20px 24px; gap: 0; }
+  .swatches { display: flex; gap: 8px; flex: 1; }
+  .swatch { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .color { height: 64px; border-radius: var(--radius-md); }
+  .label { font-size: 10px; font-weight: 500; color: var(--text-200); letter-spacing: 0.02em; }
+  .hex   { font-size: 11px; font-family: var(--font-mono); color: var(--text-300); }
+  .hero  { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding-right: 32px; min-width: 180px; }
+  .hero-chip { display: inline-flex; align-items: center; gap: 8px; background: var(--brand); color: white; border-radius: var(--radius-full); padding: 6px 14px 6px 8px; font-size: 13px; font-weight: 500; width: fit-content; }
+  .hero-dot { width: 20px; height: 20px; border-radius: 50%; background: white; opacity: 0.3; }
+  .hero-name { font-size: 12px; color: var(--text-300); margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-chip"><div class="hero-dot"></div>Claude Orange</div>
+    <div class="hero-name">--brand · #D97757</div>
+  </div>
+  <div class="swatches">
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-100)"></div>
+      <div class="label">100</div><div class="hex">#FBE8DE</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-200)"></div>
+      <div class="label">200</div><div class="hex">#F5C9B0</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-300)"></div>
+      <div class="label">300</div><div class="hex">#EDA97C</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-400)"></div>
+      <div class="label">400</div><div class="hex">#E28F5E</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-500); outline: 2px solid var(--orange-500); outline-offset: 2px;"></div>
+      <div class="label" style="color:var(--brand); font-weight:700">500 ★</div><div class="hex">#D97757</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-600)"></div>
+      <div class="label">600</div><div class="hex">#C4643F</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-700)"></div>
+      <div class="label">700</div><div class="hex">#A05030</div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background:var(--orange-800)"></div>
+      <div class="label">800</div><div class="hex">#7A3D22</div>
+    </div>
+  </div>
+</body>
+</html>

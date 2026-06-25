@@ -1,0 +1,45 @@
+/* Claude Design System — Border Radius Tokens
+   Philosophy: generous rounding on interactive elements; flat edges on prose/content.
+   Avatars and brand marks are fully circular.
+*/
+
+:root {
+
+  /* ── Scale ─────────────────────────────────────────── */
+  --radius-none:   0px;
+  --radius-xs:     4px;   /* subtle — checkboxes, small tags        */
+  --radius-sm:     6px;   /* small buttons, inline code chips       */
+  --radius-md:     8px;   /* default buttons, small cards           */
+  --radius-lg:     12px;  /* input fields, cards                    */
+  --radius-xl:     16px;  /* composer / text area                   */
+  --radius-2xl:    20px;  /* message bubbles (human turn)           */
+  --radius-3xl:    28px;  /* large pill buttons                     */
+  --radius-full:   9999px; /* fully circular — avatars, toggles     */
+
+  /* ── Semantic Radii ────────────────────────────────── */
+  --radius-btn-sm:       var(--radius-sm);
+  --radius-btn-md:       var(--radius-md);
+  --radius-btn-lg:       var(--radius-lg);
+  --radius-btn-pill:     var(--radius-full);
+
+  --radius-input:        var(--radius-lg);
+  --radius-composer:     var(--radius-xl);
+
+  --radius-card:         var(--radius-lg);
+  --radius-card-lg:      var(--radius-xl);
+
+  --radius-tooltip:      var(--radius-sm);
+  --radius-badge:        var(--radius-xs);
+  --radius-tag:          var(--radius-xs);
+  --radius-chip:         var(--radius-full);
+
+  --radius-message:      var(--radius-2xl);   /* human message bubble     */
+  --radius-avatar:       var(--radius-full);
+  --radius-icon:         var(--radius-sm);
+
+  --radius-modal:        var(--radius-xl);
+  --radius-dropdown:     var(--radius-lg);
+  --radius-popover:      var(--radius-lg);
+
+  --radius-code-block:   var(--radius-md);
+}

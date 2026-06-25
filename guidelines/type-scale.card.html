@@ -1,0 +1,28 @@
+<!-- @dsCard group="Type" viewport="700x320" name="Escala tipográfica" subtitle="DM Sans — 10 pasos desde 10px hasta 60px" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 20px 28px; display: flex; flex-direction: column; gap: 0; }
+  .row { display: flex; align-items: baseline; gap: 16px; padding: 5px 0; border-bottom: 1px solid var(--border-100); }
+  .row:last-child { border-bottom: none; }
+  .size-label { font-size: 10px; font-family: var(--font-mono); color: var(--text-300); min-width: 90px; }
+  .sample { color: var(--text-100); line-height: 1.2; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+</style>
+</head>
+<body>
+  <div class="row"><div class="size-label">--text-2xs · 10px</div><div class="sample" style="font-size:var(--text-2xs)">Timestamp · badge</div></div>
+  <div class="row"><div class="size-label">--text-xs · 11px</div><div class="sample" style="font-size:var(--text-xs)">Meta · etiqueta secundaria</div></div>
+  <div class="row"><div class="size-label">--text-sm · 13px</div><div class="sample" style="font-size:var(--text-sm)">Navegación sidebar · UI chrome</div></div>
+  <div class="row"><div class="size-label">--text-base · 15px</div><div class="sample" style="font-size:var(--text-base)">Cuerpo de mensaje — lectura principal</div></div>
+  <div class="row"><div class="size-label">--text-md · 16px</div><div class="sample" style="font-size:var(--text-md)">Párrafo ligeramente ampliado</div></div>
+  <div class="row"><div class="size-label">--text-lg · 18px</div><div class="sample" style="font-size:var(--text-lg)">Subtítulo de sección</div></div>
+  <div class="row"><div class="size-label">--text-xl · 20px</div><div class="sample" style="font-size:var(--text-xl); font-weight:500">Encabezado de módulo</div></div>
+  <div class="row"><div class="size-label">--text-2xl · 24px</div><div class="sample" style="font-size:var(--text-2xl); font-weight:600">Título de tarjeta</div></div>
+  <div class="row"><div class="size-label">--text-3xl · 30px</div><div class="sample" style="font-size:var(--text-3xl); font-weight:600">Título de página</div></div>
+  <div class="row"><div class="size-label">--text-4xl · 36px</div><div class="sample" style="font-size:var(--text-4xl); font-weight:700">Display grande</div></div>
+  <div class="row"><div class="size-label">--text-5xl · 48px</div><div class="sample" style="font-size:var(--text-5xl); font-weight:700; color:var(--text-000)">Hero</div></div>
+</body>
+</html>

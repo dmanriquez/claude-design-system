@@ -1,0 +1,80 @@
+/* Claude Design System — Typography Tokens
+   Primary: Styrene A → substitute DM Sans
+   Display: DM Serif Display (for editorial/marketing moments)
+   Mono: Söhne Mono → substitute JetBrains Mono
+*/
+
+:root {
+
+  /* ── Font Families ─────────────────────────────────────── */
+  --font-sans:    "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-mono:    "JetBrains Mono", "Söhne Mono", ui-monospace, "Cascadia Code",
+                  "Fira Code", monospace;
+
+  /* ── Semantic Font Roles ───────────────────────────────── */
+  --font-body:      var(--font-sans);
+  --font-heading:   var(--font-sans);
+  --font-code:      var(--font-mono);
+  --font-label:     var(--font-sans);
+
+  /* ── Font Sizes ────────────────────────────────────────── */
+  --text-2xs:   10px;   /* tiny badges, timestamps            */
+  --text-xs:    11px;   /* small labels, meta                 */
+  --text-sm:    13px;   /* sidebar nav, secondary UI          */
+  --text-base:  15px;   /* body, message text                 */
+  --text-md:    16px;   /* slightly enlarged body             */
+  --text-lg:    18px;   /* sub-headings, emphasis             */
+  --text-xl:    20px;   /* section headings                   */
+  --text-2xl:   24px;   /* card titles, module headings       */
+  --text-3xl:   30px;   /* page titles                        */
+  --text-4xl:   36px;   /* large titles                       */
+  --text-5xl:   48px;   /* hero display                       */
+  --text-6xl:   60px;   /* marketing/editorial display        */
+
+  /* ── Line Heights ──────────────────────────────────────── */
+  --leading-none:     1;
+  --leading-tight:    1.2;
+  --leading-snug:     1.35;
+  --leading-normal:   1.5;
+  --leading-relaxed:  1.65;
+  --leading-loose:    1.8;
+
+  /* ── Font Weights ──────────────────────────────────────── */
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ── Letter Spacing ────────────────────────────────────── */
+  --tracking-tighter: -0.04em;
+  --tracking-tight:   -0.02em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.03em;
+  --tracking-widest:   0.1em;   /* uppercase micro-labels */
+
+  /* ── Semantic Type Scales ──────────────────────────────── */
+
+  /* Messages */
+  --message-font:       var(--font-sans);
+  --message-size:       var(--text-base);
+  --message-leading:    var(--leading-relaxed);
+  --message-weight:     var(--weight-regular);
+
+  /* Code blocks */
+  --code-font:          var(--font-mono);
+  --code-size:          13px;
+  --code-leading:       1.6;
+
+  /* UI chrome (sidebar, toolbar, nav) */
+  --ui-font:            var(--font-sans);
+  --ui-size:            var(--text-sm);
+  --ui-leading:         var(--leading-snug);
+  --ui-weight:          var(--weight-medium);
+
+  /* Input / composer */
+  --input-font:         var(--font-sans);
+  --input-size:         var(--text-base);
+  --input-leading:      var(--leading-relaxed);
+}

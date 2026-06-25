@@ -1,0 +1,52 @@
+<!-- @dsCard group="Foundations" viewport="700x180" name="Sombras · Elevación" subtitle="5 niveles de sombra — cálidas y sutiles" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--bg-200); font-family: var(--font-sans); padding: 28px 24px; display: flex; gap: 16px; align-items: flex-end; }
+  .item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .box { width: 80px; height: 56px; background: var(--bg-000); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; }
+  .name { font-size: 10px; font-weight: 600; color: var(--text-200); text-align: center; }
+  .token { font-size: 9px; font-family: var(--font-mono); color: var(--text-300); text-align: center; }
+</style>
+</head>
+<body>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-none);border:1px solid var(--border-200)"></div>
+    <div class="name">None</div>
+    <div class="token">--shadow-none</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-xs)"></div>
+    <div class="name">XS · Tooltip</div>
+    <div class="token">--shadow-xs</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-sm)"></div>
+    <div class="name">SM · Card</div>
+    <div class="token">--shadow-sm</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-md)"></div>
+    <div class="name">MD · Dropdown</div>
+    <div class="token">--shadow-md</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-lg)"></div>
+    <div class="name">LG · Modal</div>
+    <div class="token">--shadow-lg</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-xl)"></div>
+    <div class="name">XL · Overlay</div>
+    <div class="token">--shadow-xl</div>
+  </div>
+  <div class="item">
+    <div class="box" style="box-shadow:var(--shadow-focus); border:1.5px solid var(--border-focus)"></div>
+    <div class="name">Focus Ring</div>
+    <div class="token">--shadow-focus</div>
+  </div>
+</body>
+</html>

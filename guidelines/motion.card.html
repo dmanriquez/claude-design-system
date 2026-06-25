@@ -1,0 +1,39 @@
+<!-- @dsCard group="Foundations" viewport="700x200" name="Movimiento · Transiciones" subtitle="Durations · easings — rápido y con propósito" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  body { margin: 0; background: var(--bg-100); font-family: var(--font-sans); padding: 22px 28px; display: flex; gap: 32px; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 7px; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 4px 0; border-bottom: 1px solid var(--border-100); }
+  .row:last-child { border-bottom: none; }
+  .label { font-size: 10px; font-family: var(--font-mono); color: var(--text-300); min-width: 160px; }
+  .bar { height: 6px; border-radius: 3px; background: var(--brand); opacity: 0.7; }
+  .divider { width: 1px; background: var(--border-200); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--brand); flex-shrink: 0; }
+  .ease-label { font-size: 11px; color: var(--text-200); }
+</style>
+</head>
+<body>
+  <div class="col">
+    <div style="font-size:10px;font-weight:700;letter-spacing:0.08em;color:var(--text-300);text-transform:uppercase;margin-bottom:4px">Duraciones</div>
+    <div class="row"><div class="label">--duration-fast · 80ms</div><div class="bar" style="width:16px;animation:pulse 0.8s ease infinite"></div></div>
+    <div class="row"><div class="label">--duration-normal · 150ms</div><div class="bar" style="width:30px;animation:pulse 1.5s ease infinite"></div></div>
+    <div class="row"><div class="label">--duration-medium · 250ms</div><div class="bar" style="width:50px;animation:pulse 2.5s ease infinite"></div></div>
+    <div class="row"><div class="label">--duration-slow · 400ms</div><div class="bar" style="width:80px;animation:pulse 4s ease infinite"></div></div>
+    <div class="row"><div class="label">--duration-slower · 600ms</div><div class="bar" style="width:120px;animation:pulse 6s ease infinite"></div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="col">
+    <div style="font-size:10px;font-weight:700;letter-spacing:0.08em;color:var(--text-300);text-transform:uppercase;margin-bottom:4px">Easings</div>
+    <div class="row"><div class="dot"></div><div class="ease-label">ease-out · entradas de UI</div></div>
+    <div class="row"><div class="dot" style="background:var(--orange-300)"></div><div class="ease-label">ease-in · salidas de UI</div></div>
+    <div class="row"><div class="dot" style="background:var(--orange-600)"></div><div class="ease-label">ease-in-out · desplazamientos</div></div>
+    <div class="row"><div class="dot" style="background:var(--sand-700)"></div><div class="ease-label">snappy · sidebar slides</div></div>
+    <div class="row"><div class="dot" style="background:var(--orange-800)"></div><div class="ease-label">bounce · botón enviar</div></div>
+  </div>
+</body>
+</html>

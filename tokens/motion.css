@@ -1,0 +1,56 @@
+/* Claude Design System — Motion & Animation Tokens
+   Philosophy: fast, purposeful, never decorative.
+   Entrances: gentle fade + slight upward drift.
+   Exits: clean fade, no drift.
+   No bouncy springs on UI chrome; subtle spring on key interactions.
+*/
+
+:root {
+
+  /* ── Durations ─────────────────────────────────────── */
+  --duration-instant:  0ms;
+  --duration-fast:     80ms;   /* hover fills, focus rings            */
+  --duration-normal:  150ms;   /* dropdowns, tooltips, small reveals  */
+  --duration-medium:  250ms;   /* panel slides, card expands          */
+  --duration-slow:    400ms;   /* page-level transitions, modals      */
+  --duration-slower:  600ms;   /* streaming skeleton shimmer          */
+
+  /* ── Easing ────────────────────────────────────────── */
+  --ease-linear:        linear;
+  --ease-in:            cubic-bezier(0.4, 0, 1, 1);
+  --ease-out:           cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out:        cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce:        cubic-bezier(0.34, 1.56, 0.64, 1); /* subtle spring — send button */
+  --ease-snappy:        cubic-bezier(0.2, 0, 0, 1);        /* sidebar slide               */
+
+  /* ── Semantic Transitions ──────────────────────────── */
+  --transition-color:      color var(--duration-fast) var(--ease-out),
+                           background-color var(--duration-fast) var(--ease-out),
+                           border-color var(--duration-fast) var(--ease-out),
+                           fill var(--duration-fast) var(--ease-out);
+
+  --transition-opacity:    opacity var(--duration-normal) var(--ease-out);
+
+  --transition-shadow:     box-shadow var(--duration-fast) var(--ease-out);
+
+  --transition-transform:  transform var(--duration-normal) var(--ease-out);
+
+  --transition-all:        all var(--duration-normal) var(--ease-out);
+
+  --transition-panel:      transform var(--duration-medium) var(--ease-snappy),
+                           opacity var(--duration-medium) var(--ease-snappy);
+
+  --transition-modal:      transform var(--duration-slow) var(--ease-out),
+                           opacity var(--duration-slow) var(--ease-out);
+
+  /* ── Standard Animation Keyframe Names ────────────────
+     Define @keyframes in consuming DC's <helmet><style> using these names
+     so they are documented but not globally injected.
+     
+     fade-in:        opacity 0 → 1
+     slide-up:       translateY(6px) → 0  (always paired with fade-in)
+     slide-down:     translateY(-4px) → 0
+     expand-width:   width 0 → auto
+     skeleton-pulse: opacity 0.5 ↔ 1     (streaming placeholder shimmer)
+  ────────────────────────────────────────────────────── */
+}
